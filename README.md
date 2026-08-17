@@ -112,6 +112,8 @@ customer-segmentation/
 │   ├── customers_rfm.csv       # RFM features per customer
 │   ├── customers_segmented.csv # Customers with segment labels
 │   └── segmentation.db         # SQLite database (generated)
+├── notebooks/
+│   └── 01_eda_rfm_kmeans.ipynb # EDA: RFM analysis, elbow/silhouette, clusters
 ├── src/
 │   ├── preprocess.py           # RFM feature building
 │   ├── train.py                # K-Means training + optimal K search
